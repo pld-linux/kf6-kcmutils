@@ -51,6 +51,10 @@ BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 KCMUtils provides various classes to work with KCModules. KCModules
 can be created with the KConfigWidgets framework.
 
+%description -l pl.UTF-8
+KCMUtils dostarcza różnych klas do pracy z modułami KCM. Moduły
+KCM mogą być tworzone przy użyciu szkieletu KConfigWidgets.
+
 %package devel
 Summary:	Header files for %{kfname} development
 Summary(pl.UTF-8):	Pliki nagłówkowe dla programistów używających %{kfname}
