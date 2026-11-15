@@ -1,18 +1,18 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeframever	6.31
+%define		kdeframever	6.32
 %define		qtver		6.8.0
 %define		kfname		kcmutils
 
 Summary:	Utilities for KDE System Settings modules
 Name:		kf6-%{kfname}
-Version:	6.31.0
+Version:	6.32.0
 Release:	1
 License:	LGPL v2.1+
 Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/frameworks/%{kdeframever}/%{kfname}-%{version}.tar.xz
-# Source0-md5:	e997b778fd7e58f76b18f4d54fd9e68c
+# Source0-md5:	1ef0237791cbf5bd7c0094e0f4cfb133
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel >= %{qtver}
 BuildRequires:	Qt6DBus-devel >= %{qtver}
@@ -52,8 +52,8 @@ KCMUtils provides various classes to work with KCModules. KCModules
 can be created with the KConfigWidgets framework.
 
 %description -l pl.UTF-8
-KCMUtils dostarcza różnych klas do pracy z modułami KCM. Moduły
-KCM mogą być tworzone przy użyciu szkieletu KConfigWidgets.
+KCMUtils dostarcza różnych klas do pracy z modułami KCM. Moduły KCM
+mogą być tworzone przy użyciu szkieletu KConfigWidgets.
 
 %package devel
 Summary:	Header files for %{kfname} development
@@ -126,7 +126,7 @@ rm -rf $RPM_BUILD_ROOT
 %{_libdir}/qt6/qml/org/kde/kcmutils/kde-qmlmodule.version
 %{_libdir}/qt6/qml/org/kde/kcmutils/libkcmutilsqmlplugin.so
 %dir %{_libdir}/qt6/qml/org/kde/kcmutils/private
-%{_libdir}/qt6/qml/org/kde/kcmutils/private/AboutPlugin.qml
+%{_libdir}/qt6/qml/org/kde/kcmutils/private/AboutPage.qml
 %{_libdir}/qt6/qml/org/kde/kcmutils/private/GridDelegateMenu.qml
 %{_libdir}/qt6/qml/org/kde/kcmutils/private/GridViewInternal.qml
 %{_libdir}/qt6/qml/org/kde/kcmutils/qmldir
